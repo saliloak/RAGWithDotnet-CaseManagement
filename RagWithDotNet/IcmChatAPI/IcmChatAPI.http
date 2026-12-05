@@ -1,0 +1,6 @@
+@IcmChatAPI_HostAddress = http://localhost:5062
+
+GET {{IcmChatAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
