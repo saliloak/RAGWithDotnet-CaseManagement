@@ -8,7 +8,9 @@
     </PropertyGroup>
 
     <ItemGroup>
+        <PackageReference Include="Aspire.Azure.Search.Documents" Version="17.0.1" />
         <PackageReference Include="CommunityToolkit.Aspire.OllamaSharp" Version="17.0.0" />
+        <PackageReference Include="CommunityToolkit.VectorData.AzureAISearch" Version="1.0.1" />
         <PackageReference Include="Microsoft.Extensions.DataIngestion" Version="11.0.1-preview.1.26570.2" />
         <PackageReference Include="Microsoft.Extensions.DataIngestion.Markdig" Version="11.0.1-preview.1.26570.2" />
         <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.13" />

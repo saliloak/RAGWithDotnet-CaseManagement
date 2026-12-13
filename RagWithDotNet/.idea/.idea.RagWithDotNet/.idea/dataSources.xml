@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourceManagerImpl" format="xml" multifile-model="true">
+    <data-source source="LOCAL" name="cache" uuid="7a1373ff-7530-4d72-bdd5-971cba2653ec">
+      <driver-ref>redis</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-driver>jdbc.RedisDriver</jdbc-driver>
+      <jdbc-url>jdbc:redis://nuHCuVMuFCGeFdeBexuN1d@localhost:49211?ssl=true</jdbc-url>
+      <jdbc-additional-properties>
+        <property name="aspireResourceId" value="cache-wbmgnebp" />
+      </jdbc-additional-properties>
+      <working-dir>$ProjectFileDir$</working-dir>
+    </data-source>
+  </component>
+</project>

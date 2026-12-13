@@ -11,7 +11,9 @@ public class Worker(
     IEmbeddingGenerator<string, Embedding<float>> embeddingGenerator, 
     ILoggerFactory loggerFactory, 
     ILogger<Worker> logger, 
-    VectorStore vectorStore) : BackgroundService
+    VectorStore vectorStore,
+    IConfiguration configuration
+    ) : BackgroundService
 {
     protected override async Task ExecuteAsync(CancellationToken stoppingToken)
     {
@@ -26,7 +28,7 @@ public class Worker(
         using var vectorStoreWriter = new VectorStoreWriter<string>(vectorStore, 384, new VectorStoreWriterOptions()
         {
             CollectionName = "data-icm-chunks",
-            DistanceFunction = DistanceFunction.CosineDistance,
+            DistanceFunction = configuration.GetValue<string>("vectorFunction"),
             IncrementalIngestion = true
         });
 
